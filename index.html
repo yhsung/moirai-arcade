@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moirai Arcade｜三款單檔小遊戲</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%}
+  body{
+    display:grid;place-items:center;padding:36px 18px;
+    background:radial-gradient(circle at 50% 0%,#23324e 0%,#0b1020 70%);
+    color:#eaf2ff;font-family:"Avenir Next","Trebuchet MS",system-ui,-apple-system,"PingFang TC",sans-serif;
+  }
+  main{width:min(100%,900px)}
+  header{text-align:center;margin-bottom:32px}
+  .kicker{font-size:11px;font-weight:900;letter-spacing:6px;color:#7fb0ff}
+  h1{margin:10px 0 6px;font-size:clamp(38px,9vw,72px);line-height:.95;font-weight:900;letter-spacing:2px;
+    background:linear-gradient(180deg,#fff,#9fc4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{margin:0;color:#93a7c4;font-size:14px;letter-spacing:1px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  a.card{position:relative;overflow:hidden;text-decoration:none;color:inherit;display:block;
+    background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));
+    border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:24px 22px 22px;
+    box-shadow:0 18px 44px rgba(0,0,0,.3);transition:transform .2s,border-color .2s,box-shadow .2s}
+  a.card:hover{transform:translateY(-6px);border-color:rgba(150,200,255,.5);box-shadow:0 26px 60px rgba(0,0,0,.45)}
+  .icon{font-size:42px;line-height:1;filter:drop-shadow(0 6px 14px rgba(0,0,0,.4))}
+  h2{margin:14px 0 6px;font-size:24px;font-weight:900;letter-spacing:1px}
+  p{margin:0;color:#9fb2cc;font-size:13px;line-height:1.7;min-height:66px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+  .tag{font-size:10px;font-weight:800;letter-spacing:1px;color:#bcd6ff;
+    background:rgba(120,170,255,.14);padding:4px 9px;border-radius:99px}
+  .go{position:absolute;right:20px;top:20px;font-size:20px;color:#7fb0ff;transition:transform .2s}
+  a.card:hover .go{transform:translate(4px,-4px)}
+  footer{text-align:center;margin-top:28px;font-size:11px;letter-spacing:2px;color:#526582}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="kicker">MOIRAI ARCADE</div>
+    <h1>三款，剛剛好。</h1>
+    <p class="sub">Flappy Bird · Snake · 2048 — 單檔、離線可玩、成績自動保存</p>
+  </header>
+  <div class="grid">
+    <a class="card" href="flappy-bird.html">
+      <span class="go">↗</span><div class="icon">🐦</div>
+      <h2>Flappy Bird</h2>
+      <p>抓準拍翅節奏穿越水管。擦邊有驚喜，越高分天空越暗。</p>
+      <div class="tags"><span class="tag">空白鍵 / 點擊</span><span class="tag">最佳紀錄</span><span class="tag">音效</span></div>
+    </a>
+    <a class="card" href="snake.html">
+      <span class="go">↗</span><div class="icon">🐍</div>
+      <h2>Snake</h2>
+      <p>連吃疊加 COMBO，限時金色蘋果 +50；越大越快，考驗轉彎。</p>
+      <div class="tags"><span class="tag">方向鍵 / 滑動</span><span class="tag">COMBO</span><span class="tag">暫停</span></div>
+    </a>
+    <a class="card" href="2048.html">
+      <span class="go">↗</span><div class="icon">🔢</div>
+      <h2>2048</h2>
+      <p>合併數字邁向 2048，流暢滑塊動畫，走錯一步還能復原。</p>
+      <div class="tags"><span class="tag">WASD / 滑動</span><span class="tag">復原 12 步</span><span class="tag">最佳紀錄</span></div>
+    </a>
+  </div>
+  <footer>CLICK A CARD TO PLAY</footer>
+</main>
+</body>
+</html>
